@@ -360,7 +360,7 @@ Ustanovenie dobre ilustruje všeobecný prístup zákona k zmenám príslušnost
 
 *Poznámka pod čiarou:* [4] § 51 ods. 4 zákona č. 757/2004 Z. z. v znení neskorších predpisov.
 
-Ustanovenie § 18l je prvým z troch prechodných ustanovení k rozsiahlej reorganizácii mapy súdov účinnej od 1. júna 2023 (§ 18l až § 18n). Upravuje zánik štrnástich okresných súdov mimo Bratislavy a Košíc a prechod ich agendy na nástupnícke súdy.
+Ustanovenie § 18l je prvým z troch prechodných ustanovení k rozsiahlej reorganizácii mapy súdov účinnej od 1. júna 2023 (§ 18l až § 18n). Upravuje zánik pätnástich okresných súdov mimo Bratislavy a Košíc a prechod ich agendy na nástupnícke súdy.
 
 **Odsek 1 – univerzálny prechod.** Od 1. júna 2023 prechádza výkon súdnictva a všetky práva a povinnosti vrátane správy majetku štátu, pracovnoprávnych a štátnozamestnaneckých vzťahov, iných právnych vzťahov a osobitných vzťahov sudcov a prísediacich k štátu z týchto súdov: Bánovce nad Bebravou a Partizánske na Prievidzu, Brezno na Banskú Bystricu, Čadca na Žilinu, Dolný Kubín na Námestovo, Kežmarok na Poprad, Nové Mesto nad Váhom a Považská Bystrica na Trenčín, Piešťany na Trnavu, Revúca na Rimavskú Sobotu, Ružomberok na Liptovský Mikuláš, Skalica na Senicu, Svidník na Bardejov, Topoľčany na Nitru a Veľký Krtíš na Lučenec. Nástupnícke súdy majú v sídlach zaniknutých súdov spravidla pracoviská (§ 2). Na rozdiel od § 15 ods. 1 a § 18k zákon nezachováva príslušnosť zanikajúcich súdov v začatých veciach – keďže tieto súdy zanikli, prechádzajú na nástupcu aj rozpracované veci.
 
