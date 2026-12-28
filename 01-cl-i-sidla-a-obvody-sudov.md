@@ -14,6 +14,11 @@ Sídlo súdu je obec, v ktorej súd má svoje umiestnenie; obvod súdu je územi
 
 Pre výklad je podstatné, že zákon sám o sebe neurčuje miestnu príslušnosť v konkrétnej veci. Tá vyplýva z procesných predpisov, ktoré na obvod súdu nadväzujú (napríklad podľa bydliska alebo sídla účastníka, miesta činu či polohy nehnuteľnosti). Zákon o sídlach a obvodoch súdov je preto „mapovým podkladom“, bez ktorého by procesné pravidlá o miestnej príslušnosti nebolo možné aplikovať. Druhá zložka účelu, teda pôsobnosť súdov so špecializovanou agendou, sa v účinnom znení prejavuje najmä úpravou Špecializovaného trestného súdu (§ 5) a prechodnými ustanoveniami o rozdelení agendy medzi mestské súdy v Bratislave (§ 18n ods. 2); pôvodné ustanovenia o špecializovaných súdoch (§ 6 až § 14) v účinnom znení obsiahnuté nie sú.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Ndob/47/2023](https://obcan.justice.sk/content/public/item/93a5d500-9f84-4dda-8a78-ba086e906aa2) — 11. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Ndob-47-2023.md)
+  > „Prechodom výkonu súdnictva sa sleduje ustanovenie pôsobnosti niektorých súdov so špecializovanou agendou ako to vyplýva z § 1 zákona č. 371/2004 Z. z., pričom daným zákonom a nie CSP bol zavedený inštitút prechodu výkonu súdnictva. V prípade, že by výnimka z naznačeného pravidla nebola ustanovená, vo veci by podľa výslovného znenia zákona mal konať neexistujúci súd alebo súd, ktorý by nemal v pôsobnosti špecializovanú agendu a u ktorého nie je právnym poriadkom dovolené, aby i tak vo veci konal a rozhodoval (§ 40 CSP za bodkočiarkou), opak, čoho sleduje práve zákon č. 371/2004 Z. z.“
+
 ### § 2 — Sídla a obvody okresných súdov
 
 **Znenie predpisu:**
@@ -222,6 +227,11 @@ Ustanovenie § 3a určuje sídla a obvody troch správnych súdov, ktoré tvoria
 
 Príklad: Spoločnosť so sídlom v okrese Partizánske (Trenčiansky kraj) napáda rozhodnutie orgánu verejnej správy. Hoci jej veci v civilnej agende patria Okresnému súdu Prievidza a v odvolacom konaní Krajskému súdu v Trenčíne, v správnom súdnictve bude pri miestnej príslušnosti viazanej na jej sídlo príslušný Správny súd v Banskej Bystrici, ktorého obvod tvorí aj Trenčiansky kraj.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/44/2023](https://obcan.justice.sk/content/public/item/670243b1-624f-4a5e-a506-5e7e142884f0) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-44-2023.md)
+  > „Preto postupom v zmysle §493e SSP v spojení s ust. § 462 ods. 1 SSP, rešpektujúc povahu kasačného konania, vec vrátil na ďalšie konanie Správnemu súdu v Košiciach, ako súdu príslušnému na prejednanie veci pôvodne vedenej na Krajskom súde v Prešove“
+
 ### § 4 — Najvyšší súd Slovenskej republiky
 
 **Znenie predpisu:**
@@ -235,6 +245,12 @@ Ustanovenie má predovšetkým deklaratórnu a systematickú povahu. Uzatvára h
 V porovnaní s predchádzajúcimi ustanoveniami § 4 neobsahuje žiadne pracovisko ani iné členenie. Celoštátny obvod má význam najmä tam, kde procesný predpis odkazuje na súd, „v ktorého obvode“ sa niečo nachádza: v prípade Najvyššieho súdu je táto podmienka splnená vždy, ak ide o skutočnosť na území Slovenskej republiky.
 
 Odlíšiť treba Najvyšší súd od Najvyššieho správneho súdu Slovenskej republiky (§ 4a), ktorý má takisto sídlo v Bratislave a celoštátny obvod, ale pôsobí v sústave správnych súdov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Ndc/9/2016](https://www.nsud.sk/data/att/94e/657233.50a6b9.pdf) — 8. 6. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Ndc-9-2016.md)
+  > „Postavenie súdov bezprostredne nadriadených Okresnému súdu Bratislava I a Okresnému súdu Liptovský Mikuláš totiž prislúcha v prvom prípade Krajskému súdu v Bratislave a v druhom Krajskému súdu v Žiline, takže v rámci trojstupňovej sústavy všeobecných súdov Slovenskej republiky je najbližším spoločne nadriadeným súdom obom okresným súdom, o ktoré tu ide, až najvyšší súd“
+  *Poznámka:* Rozhodnutie vychádza zo znenia pred reformou súdnej mapy (pred 1. júnom 2023, keď Okresný súd Bratislava I ešte nemal označenie Mestský súd Bratislava I).
 
 ### § 4a — Najvyšší správny súd Slovenskej republiky
 
