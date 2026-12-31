@@ -8,7 +8,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 5 rozhodnutí, 
 |---|---|---|---|---|---|
 | NS SR | [3Ndob/47/2023](NS-SR-3Ndob-47-2023.md) | 11. 12. 2023 | uznesenie | § 1 | [NS-SR-3Ndob-47-2023.md](NS-SR-3Ndob-47-2023.md) |
 | NS SR | [3Ndob/70/2023](NS-SR-3Ndob-70-2023.md) | 11. 12. 2023 | uznesenie | § 18l; § 18n | [NS-SR-3Ndob-70-2023.md](NS-SR-3Ndob-70-2023.md) |
-| NS SR | [5To/8/2014](NS-SR-5To-8-2014.md) | 23. 10. 2014 | rozsudok | § 18i | [NS-SR-5To-8-2014.md](NS-SR-5To-8-2014.md) |
+| NS SR | [5To/8/2014](NS-SR-5To-8-2014.md) | 23. 10. 2014 | uznesenie | § 18i | [NS-SR-5To-8-2014.md](NS-SR-5To-8-2014.md) |
 | NS SR | [6Ndc/9/2016](NS-SR-6Ndc-9-2016.md) | 8. 6. 2016 | uznesenie | § 4 | [NS-SR-6Ndc-9-2016.md](NS-SR-6Ndc-9-2016.md) |
 | NSS SR | [3Svk/44/2023](NSS-SR-3Svk-44-2023.md) | 25. 2. 2026 | rozsudok | § 3a | [NSS-SR-3Svk-44-2023.md](NSS-SR-3Svk-44-2023.md) |
 
