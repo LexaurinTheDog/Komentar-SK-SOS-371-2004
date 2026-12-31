@@ -29,7 +29,7 @@ Vyťažených bolo 6 judikatúrnych téz z 5 miestnych rozhodnutí.
 
 ### [§ 18i — Prechodné ustanovenia k úpravám účinným dňom vyhlásenia nálezu Ústavného súdu Slovenskej republiky PL. ÚS 17/08 z 20. mája 2009 v Zbierke zákonov Slovenskej republiky](02-prechodne-a-zaverecne-ustanovenia-cl-ii-cl-iii.md)
 
-- *NS SR* [5To/8/2014](judikatura/NS-SR-5To-8-2014.md) ([plný text](https://www.nsud.sk/data/att/d04/663288.a10679.pdf)) — 23. 10. 2014, rozsudok, citovaná pasáž
+- *NS SR* [5To/8/2014](judikatura/NS-SR-5To-8-2014.md) ([plný text](https://www.nsud.sk/data/att/d04/663288.a10679.pdf)) — 23. 10. 2014, uznesenie, citovaná pasáž
   > „Záverom treba zdôrazniť, že súd nemôže takýmto spôsobom riešiť otázku ústavnosti svojej existencie z pohľadu ústavnosti svojho vzniku a pôsobnosti. Na to by musel iný ústavne a zákonom oprávnený subjekt podať návrh na začatie konania pred ústavným súdom o súlade § 18i zákona č. 371/2004 Z. z., resp. celého alebo časti zákona č. 291/2009 Z. z. o zriadení Špecializovaného trestného súdu s Ústavou Slovenskej republiky.“
 
 ### [§ 18l — Prechodné ustanovenia k úpravám sídiel a obvodov okresných súdov](02-prechodne-a-zaverecne-ustanovenia-cl-ii-cl-iii.md)

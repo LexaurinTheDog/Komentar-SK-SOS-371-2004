@@ -290,7 +290,7 @@ Systematicky § 18i spája § 18 ods. 2 (Špeciálny súd so sídlom v Bratislav
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5To/8/2014](https://www.nsud.sk/data/att/d04/663288.a10679.pdf) — 23. 10. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5To-8-2014.md)
+- *NS SR* [5To/8/2014](https://www.nsud.sk/data/att/d04/663288.a10679.pdf) — 23. 10. 2014, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5To-8-2014.md)
   > „Záverom treba zdôrazniť, že súd nemôže takýmto spôsobom riešiť otázku ústavnosti svojej existencie z pohľadu ústavnosti svojho vzniku a pôsobnosti. Na to by musel iný ústavne a zákonom oprávnený subjekt podať návrh na začatie konania pred ústavným súdom o súlade § 18i zákona č. 371/2004 Z. z., resp. celého alebo časti zákona č. 291/2009 Z. z. o zriadení Špecializovaného trestného súdu s Ústavou Slovenskej republiky.“
 
 ### § 18j — Prechodné ustanovenie k úpravám účinným od 1. januára 2012
